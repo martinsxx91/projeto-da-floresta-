@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>História Interativa: A Cidade Perdida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="game-banner">
+            <div class="forest-art">🌲 🏛️ 🌊</div>
+        </div>
+
+        <div class="story-box">
+            <p id="story-text">Um dia desses, dentro de um livro da biblioteca da escola, eu descobri uma carta antiga sobre uma cidade perdida, escondida por riquezas e belezas naturais. Nessa carta, a autora deixa algumas pistas para encontrar essa cidade e eu decidi segui-las!</p>
+        </div>
+
+        <div class="choice-container" id="choices">
+            <button class="btn" onclick="goToStep('rio')">Rio de Janeiro</button>
+            <button class="btn" onclick="goToStep('pernambuco')">Pernambuco</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

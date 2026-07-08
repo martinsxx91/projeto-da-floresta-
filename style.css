@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1a2e1a;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #ffffff;
+}
+
+.game-container {
+    background-color: #0d1f0d;
+    border: 3px solid #3b6e3b;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 700px;
+    padding: 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.game-banner {
+    background: linear-gradient(to bottom, #1e4620, #0f2b11);
+    height: 180px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    border: 1px solid #2d5a2d;
+}
+
+.forest-art {
+    font-size: 3rem;
+    letter-spacing: 10px;
+}
+
+.story-box {
+    min-height: 100px;
+    margin-bottom: 25px;
+}
+
+#story-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #e0ebe0;
+}
+
+.choice-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background-color: #4a854a;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+    background-color: #5ea35e;
+    transform: translateY(-2px);
+}
+
+/* Estilo especial para o botão do final secreto */
+.btn-secret {
+    background-color: #d4af37;
+    color: #1a2e1a;
+    animation: pulse 1.5s infinite;
+}
+
+.btn-secret:hover {
+    background-color: #ffd700;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(212, 175, 55, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+}
